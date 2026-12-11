@@ -2,8 +2,9 @@ html {
   box-sizing: border-box;
 }
 
-::before,
-::after {
+*,
+*::before,
+*::after {
   box-sizing: inherit;
 }
 
@@ -17,8 +18,8 @@ img {
 }
 
 @font-face {
-  font-family: 'OpenSans';
-  src: local('OpenSans-Regular'),
+  font-family: 'Muller';
+  src: local('Muller Regular'),
     url('../fonts/MullerRegular.woff2') format('woff2'),
     url('../fonts/MullerRegular.woff') format('woff');
   font-weight: 400;
@@ -27,8 +28,8 @@ img {
 }
 
 @font-face {
-  font-family: 'OpenSans';
-  src: local('OpenSans-Light'),
+  font-family: 'Muller';
+  src: local('Muller Light'),
     url('../fonts/MullerLight.woff2') format('woff2'),
     url('../fonts/MullerLight.woff') format('woff');
   font-weight: 300;
@@ -37,8 +38,8 @@ img {
 }
 
 @font-face {
-  font-family: 'OpenSans';
-  src: local('OpenSans-Medium'),
+  font-family: 'Muller';
+  src: local('Muller Medium'),
     url('../fonts/MullerMedium.woff2') format('woff2'),
     url('../fonts/MullerMedium.woff') format('woff');
   font-weight: 500;
@@ -47,28 +48,28 @@ img {
 }
 
 @font-face {
-  font-family: 'OpenSans';
-  src: local('OpenSans-Light'),
+  font-family: 'Muller';
+  src: local('Muller Bold'),
     url('../fonts/MullerBold.woff2') format('woff2'),
     url('../fonts/MullerBold.woff') format('woff');
-  font-weight: 600;
+  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 body {
-  min-width: 1200px;
-  font-family: sans-serif;
+  min-width: 1230px;
+  font-family: 'Muller', sans-serif;
   background-color: #F1F1F1;
 }
 
-.list-resel {
+.list-reset {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.btn resel {
+.btn-reset {
   padding: 0;
   border: none;
   background-color: transparent;
@@ -80,7 +81,7 @@ body {
 }
 
 .container {
-  width: 1200px;
+  width: 1230px;
   padding: 0 15px;
   margin: 0 auto;
 }
@@ -91,7 +92,7 @@ body {
   margin-left: 40px;
 }
 
-.ofset {
+.offset {
   padding-top: 70px;
 }
 
@@ -101,6 +102,7 @@ body {
 }
 
 .header-container {
+  display: flex;
   flex-direction: column;
 }
 
@@ -133,7 +135,7 @@ body {
   align-items: center;
 }
 
-.headr-contacts {
+.header-contacts {
   margin-right: auto;
   margin-left: 34px;
   font-weight: 500;
@@ -348,7 +350,7 @@ body {
   margin-bottom: 26px;
 }
 
-.blog-previem-txt {
+.blog-preview-txt {
   padding-left: 45px;
 }
 
@@ -375,7 +377,7 @@ body {
   color: #000000;
 }
 
-.advantags-title {
+.advantages-title {
   font-style: normal;
   font-weight: 400;
   font-size: 40px;
